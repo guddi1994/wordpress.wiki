@@ -99,6 +99,8 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 * Click on _**Next**_. 
 
+![location of pages](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(25).png)
+
 * Click on _**Add Items**_. Move the pages one by one. Click on _**Reorder**_.
 
 * Now your Pages will appear on the upper right-hand side of your Home Page.
