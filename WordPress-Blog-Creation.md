@@ -27,11 +27,11 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 
 
-**Step 3:** Get your site a domain name.
+**Step 3:** Get your site a Domain Name.
 
 * Type the domain name you want.
 
-* Select the free option.
+* Select the **Free** option.
 
 * Click on **_Start with a free site._**
 
@@ -45,11 +45,11 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 
 
-**Step 4:** Provide a name to your site.
+**Step 4:** Provide a Name to your site.
 
 ![site name](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(11).png)
 
-* Provide a site title and click on **_Save settings_**.
+* Provide a Site Title and click on **_Save settings_**.
 
 ![site title](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(12).png)
 
@@ -87,7 +87,7 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 **Step 7**: Add Pages to your website.
 
-* Go to the Pages option in the dashboard.
+* Go to the **Pages** option in the dashboard.
 
 ![pages](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(15).png)
 
@@ -105,7 +105,19 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 ![add items](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(26).png)
 
-
+![reorder](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(27).png)
 
 * Now your Pages will appear on the upper right-hand side of your Home Page.
+
+
+
+**Step 8**: Start writing your post.
+
+* Select the **Posts** option in the dashboard.
+
+* Add a title and start writing. You can also choose your own block styles. 
+
+* Make edits as per your preference. 
+
+* Click on _**Update**_ when you are ready with your post.
 
