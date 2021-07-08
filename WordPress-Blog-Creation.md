@@ -33,6 +33,7 @@ Let's get started!
 
 * Click on **_Start with a free site._**
 
+![domain name](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(7).png)
 
 
 
