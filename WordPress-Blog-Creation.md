@@ -71,6 +71,10 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
  
 
 
+**Step 6:** Make sure to launch your site.
 
+* Click on **_Skip Purchase_**.
+
+* Click on **_Continue with your free site_** option at the top of the page.
 
 
