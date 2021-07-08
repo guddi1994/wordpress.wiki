@@ -1,34 +1,31 @@
 # **Publish Your First Blog on WordPress**
 
-## Table of Content
-* [Visit WordPress Website](#Visit-the-Website)
-
-* [Start your Website](#Click-on-**_Start-your-website_**)
-
-* [Get your site a Domain Name](#Get-your-site-a-Domain-Name)
-
-* [Provide a name to your site](#Provide-a-Name-to-your-site)
-
-* [Confirm your email address](#Confirm-your-email-address)
-
-* [Make sure to launch your site](#Make-sure-to-launch-your-site)
-
-* [Add Pages to your website](#Add-Pages-to-your-website)
-
-* [Start writing your post](#Start-writing-your-post)
-
-
-
-### Follow the steps to create a free blog on WordPress:
-
 Don't have an account on WordPress? Getting confused on how to start writing blogs on WordPress? Want to have a free account? Do not worry. You are in the right place for clear guidance. 
 
 
- **_Let's get started!_**
+## Table of Content
+
+[Step 1: Visit WordPress Website](###**Step-1:**-Visit-the-website)
+
+[Start your Website](#Click-on-**_Start-your-website_**)
+
+[Get your site a Domain Name](#Get-your-site-a-Domain-Name)
+
+[Provide a name to your site](#Provide-a-Name-to-your-site)
+
+[Confirm your email address](#Confirm-your-email-address)
+
+[Make sure to launch your site](#Make-sure-to-launch-your-site)
+
+[Add Pages to your website](#Add-Pages-to-your-website)
+
+[Start writing your post](#Start-writing-your-post)
+ 
 
 
 
-### **Step 1:** Visit the Website
+## **Step 1:** Visit the Website.
+
 * [wordpress website](https://wordpress.com/)
 
 ![website image](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(32).png)
@@ -37,7 +34,7 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 
 
-### **Step 2:** Click on **_Start your website_**
+### **Step 2:** Click on _Start your website_
 
 * Type your Email address.
 
