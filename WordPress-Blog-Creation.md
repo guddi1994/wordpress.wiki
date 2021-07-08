@@ -85,17 +85,21 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 
 
-**Step 7**: Add pages to your website.
+**Step 7**: Add Pages to your website.
 
-* Go to the pages option in the dashboard.
+* Go to the Pages option in the dashboard.
 
-* Add new pages according to your preference.
+![pages](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(16).png)
 
-* To add the pages on the upper right hand of your home page, click on the _**Primary**_ option under Menu Location. Make sure to provide a menu name.
+* Add new Pages according to your preference.
+
+
+
+* To add the Pages on the upper right hand of your home page, click on the _**Primary**_ option under Menu Location. Make sure to provide a Menu Name.
 
 * Click on _**Next**_. 
 
 * Click on _**Add Items**_. Move the pages one by one. Click on _**Reorder**_.
 
-* Now your pages will appear on the upper right-hand side of your home page.
+* Now your Pages will appear on the upper right-hand side of your Home Page.
 
