@@ -93,7 +93,7 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 * Add new Pages according to your preference.
 
-
+![new pages](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(16).png)
 
 * To add the Pages on the upper right hand of your home page, click on the _**Primary**_ option under Menu Location. Make sure to provide a Menu Name.
 
