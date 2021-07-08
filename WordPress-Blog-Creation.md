@@ -4,7 +4,9 @@
 
 ##  Follow the steps to create a free blog on WordPress:
 
-Let's get started!
+Don't have an account on WordPress? Getting confused on how to start writing blogs on WordPress? Want to have a free account? Do not worry. You are in the right place for clear guidance. 
+
+### **_Let's get started!_**
 
 
 **Step 1:** Visit [wordpress website](https://wordpress.com/)
@@ -65,7 +67,7 @@ Let's get started!
 
 * Click on _**Confirm Now**_.
 
-
+![email confirmation](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(19).png)
  
 
 
