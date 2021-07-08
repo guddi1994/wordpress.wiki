@@ -43,7 +43,13 @@ Let's get started!
 
 
 
-Step 4:  
+**Step 4:** Provide a name to your site.
+
+* Provide a site title and click on **_Save settings_**.
+
+* Click on **_Return to the checklist_**.
+
+
 
 
 
