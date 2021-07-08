@@ -44,13 +44,29 @@ Let's get started!
 
 
 **Step 4:** Provide a name to your site.
+
 ![site name](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(11).png)
 
 * Provide a site title and click on **_Save settings_**.
+
 ![site title](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(12).png)
 
 * Click on **_Return to the checklist_**.
 
+![return to the checklist](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(13).png)
+
+
+
+**Step 5:** Confirm your email address.
+
+* Check your mail. 
+
+* Open the message sent by the WordPress team.
+
+* Click on _**Confirm Now**_.
+
+
+ 
 
 
 
