@@ -44,8 +44,10 @@ Let's get started!
 
 
 **Step 4:** Provide a name to your site.
+![site name](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(11).png)
 
 * Provide a site title and click on **_Save settings_**.
+
 
 * Click on **_Return to the checklist_**.
 
