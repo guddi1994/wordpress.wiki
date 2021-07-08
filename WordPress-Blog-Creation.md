@@ -1,21 +1,43 @@
 # **Publish Your First Blog on WordPress**
 
+## Table of Content
+* [Visit WordPress Website](#Visit-the-Website)
+
+* [Start your Website](#Click-on-**_Start-your-website_**)
+
+* [Get your site a Domain Name](#Get-your-site-a-Domain-Name)
+
+* [Provide a name to your site](#Provide-a-Name-to-your-site)
+
+* [Confirm your email address](#Confirm-your-email-address)
+
+* [Make sure to launch your site](#Make-sure-to-launch-your-site)
+
+* [Add Pages to your website](#Add-Pages-to-your-website)
+
+* [Start writing your post](#Start-writing-your-post)
 
 
-##  Follow the steps to create a free blog on WordPress:
+
+### Follow the steps to create a free blog on WordPress:
 
 Don't have an account on WordPress? Getting confused on how to start writing blogs on WordPress? Want to have a free account? Do not worry. You are in the right place for clear guidance. 
 
-### **_Let's get started!_**
+
+ **_Let's get started!_**
 
 
-**Step 1:** Visit [wordpress website](https://wordpress.com/)
+
+### **Step 1:** Visit the Website
+* [wordpress website](https://wordpress.com/)
 
 ![website image](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(32).png)
 
 
 
-**Step 2:** Click on **_Start your website_**
+
+
+### **Step 2:** Click on **_Start your website_**
 
 * Type your Email address.
 
@@ -27,7 +49,9 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 
 
-**Step 3:** Get your site a Domain Name.
+
+
+### **Step 3:** Get your site a Domain Name.
 
 * Type the domain name you want.
 
@@ -45,7 +69,9 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 
 
-**Step 4:** Provide a Name to your site.
+
+
+### **Step 4:** Provide a Name to your site.
 
 ![site name](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(11).png)
 
@@ -59,7 +85,9 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 
 
-**Step 5:** Confirm your email address.
+
+
+### **Step 5:** Confirm your email address.
 
 * Check your mail. 
 
@@ -71,7 +99,9 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
  
 
 
-**Step 6:** Make sure to launch your site.
+
+
+### **Step 6:** Make sure to launch your site.
 
 ![site launch](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(21).png)
 
@@ -85,7 +115,9 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 
 
-**Step 7**: Add Pages to your website.
+
+
+### **Step 7**: Add Pages to your website.
 
 * Go to the **Pages** option in the dashboard.
 
@@ -111,7 +143,9 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 
 
-**Step 8**: Start writing your post.
+
+
+### **Step 8**: Start writing your post.
 
 * Select the **Posts** option in the dashboard.
 
@@ -125,5 +159,11 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 * Click on _**Update**_ when you are ready with your post.
 
+![update post](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(31).png)
 
+
+
+
+
+_**For more information, please contact**_ varsha.karmakar@gmail.com
 
