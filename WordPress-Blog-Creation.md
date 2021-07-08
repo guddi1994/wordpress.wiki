@@ -115,7 +115,11 @@ Don't have an account on WordPress? Getting confused on how to start writing blo
 
 * Select the **Posts** option in the dashboard.
 
+![post option](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(29).png)
+
 * Add a title and start writing. You can also choose your own block styles. 
+
+
 
 * Make edits as per your preference. 
 
