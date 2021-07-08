@@ -47,9 +47,10 @@ Let's get started!
 ![site name](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(11).png)
 
 * Provide a site title and click on **_Save settings_**.
-
+![site title](https://github.com/guddi1994/wordpress/blob/main/Screenshot%20(12).png)
 
 * Click on **_Return to the checklist_**.
+
 
 
 
